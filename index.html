@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NOTEPAD ARAP</title>
+
+
+<!-- FONT -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+
+<!-- ICON -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
+<!-- CSS -->
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="background">
+
+    <div class="grid"></div>
+
+    <div class="blur blur1"></div>
+
+    <div class="blur blur2"></div>
+
+</div>
+
+
+
+<div class="container">
+
+
+    <header class="header">
+
+        <div class="logo">
+
+            <h1>✦ NOTEPAD ARAP ✦</h1>
+
+            <p></p>
+
+        </div>
+
+    </header>
+
+
+
+
+
+    <section class="status">
+
+
+        <div class="status-box">
+
+            <i class="fa-solid fa-book"></i>
+
+            <div>
+                <span>Total Catatan</span>
+                <h3 id="totalNote">0</h3>
+            </div>
+
+        </div>
+
+
+
+
+        <div class="status-box">
+
+            <i class="fa-solid fa-star"></i>
+
+            <div>
+                <span>Favorite</span>
+                <h3 id="favoriteNote">0</h3>
+            </div>
+
+        </div>
+
+
+
+
+        <div class="status-box">
+
+            <i class="fa-solid fa-clock"></i>
+
+            <div>
+                <span>Update Terakhir</span>
+                <h3 id="lastUpdate">-</h3>
+            </div>
+
+        </div>
+
+
+    </section>
+
+
+
+
+
+    <section class="toolbar">
+
+
+        <div class="search">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input 
+            id="searchInput"
+            type="text"
+            placeholder="Cari catatan..."
+            >
+
+        </div>
+
+
+
+        <button id="newNote">
+
+            <i class="fa-solid fa-plus"></i>
+
+            Catatan Baru
+
+        </button>
+
+
+    </section>
+
+
+
+
+
+
+    <section 
+    id="notesContainer"
+    class="notes-grid">
+
+    </section>
+
+
+
+</div>
+
+
+
+
+
+
+
+<!-- POPUP TAMBAH CATATAN -->
+
+<div id="popup" class="popup">
+
+
+    <div class="popup-card">
+
+
+        <div class="popup-header">
+
+
+            <h2>
+                Catatan Baru
+            </h2>
+
+
+            <button id="closePopup">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+
+        </div>
+
+
+
+
+
+        <div class="popup-body">
+
+
+            <input
+            id="titleInput"
+            type="text"
+            placeholder="Judul Catatan"
+            >
+
+
+
+            <textarea
+            id="noteInput"
+            placeholder="Tulis catatan..."
+            ></textarea>
+
+
+        </div>
+
+
+
+
+
+
+
+        <div class="popup-footer">
+
+
+            <button id="cancelBtn">
+
+                Batal
+
+            </button>
+
+
+
+
+            <button id="saveBtn">
+
+                Simpan
+
+            </button>
+
+
+        </div>
+
+
+
+    </div>
+
+
+</div>
+
+
+
+
+
+<!-- JAVASCRIPT -->
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
